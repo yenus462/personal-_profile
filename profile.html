@@ -1,0 +1,45 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Profile - Yenus Bahta</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Heading -->
+    <h1>Yenus Bahta</h1>
+
+    <!-- Short Bio Paragraph -->
+    <p>
+        My name is Yenus Bahta, and I am a third-year Computer Science and Engineering student at Adama Science and Technology University (ASTU). I am passionate about technology and currently focused on becoming a Full Stack Web Developer. I am highly interested in building modern, efficient, and user-friendly web applications, and I am continuously improving my skills in both front-end and back-end development.
+    </p>
+
+    <!-- Image -->
+    <img src=".jpg" alt="my photo">
+
+    <!-- Contact Form -->
+    <h2>Contact Me</h2>
+    <form id="contactForm">
+        <label for="name">Name:</label><br>
+        <input type="text" id="name" name="name" placeholder="Your Name" required><br><br>
+
+        <label for="email">Email:</label><br>
+        <input type="email" id="email" name="email" placeholder="Your Email" required><br><br>
+
+        <label for="message">Message:</label><br>
+        <textarea id="message" name="message" placeholder="Write your message here..." rows="5" required></textarea><br><br>
+
+        <button type="submit">Submit</button>
+    </form>
+
+    <!-- JavaScript: Simple alert on form submission -->
+    <script>
+        document.getElementById('contactForm').addEventListener('submit', function(event){
+            event.preventDefault(); // prevent form from actual submission
+            alert('Thank you! Your message has been sent.');
+        });
+    </script>
+</body>
+</html>
